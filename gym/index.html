@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>名單開發服務流程｜健身房</title>
+<meta name="description" content="雲拓幫健身房做的事很單純：找到對的人、讓他留下聯絡方式、約他來體驗。每一關有數字、有做法、有真實案例和素材。">
+<meta name="claude:search" content="一頁式服務流程提案：說明名單開發從廣告、問卷篩選、接通、邀約到到場的每一關怎麼做，附匿名真實案例的每月數字、投資報酬率長條圖、問題到結果的時間軸和打碼後的廣告素材。像一份給老闆看的提案網頁。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 給老闆看的提案：清楚、可信，像一份好報告
+   IDEA 一張訓練課表：一關一關往前，每關都有數字和證據
+   PICTURE 首屏一條真實漏斗；案例區每月倍數長條＋打碼素材截圖
+   COLOUR 品牌主色大色塊＋淡底＋一個橘色重點
+   TYPE Noto Sans TC 900 標題＋400 內文
+   LAYOUT 標題在上、漏斗全寬；手機時改直排 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#2a2d31,#e6e8eb);--mute:light-dark(#6b7177,#a0a6ad);--line:light-dark(#e3e5e8,#2b2f34);--c1:light-dark(#1f3a5f,#9ab8dc);--c2:light-dark(#f1f3f6,#15181d);--acc:#d9963c;--on1:light-dark(#fff,#111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+b,strong{font-weight:700}
+@media(max-width:600px){body{font-size:16px}}
+h1,h2,h3{font-weight:900;letter-spacing:-.01em;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}h3{font-size:22px}
+p{margin:0 0 10px}img{max-width:100%;display:block}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.sub{color:var(--mute);max-width:62ch;margin-bottom:24px}
+.nw{white-space:nowrap}.mute{color:var(--mute)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{position:relative;color:#fff;background:#222 url(img/bg_gym.jpg) center/cover no-repeat;isolation:isolate}
+.top::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,#1f3a5f 70%,#000) ,color-mix(in srgb,#1f3a5f 35%,transparent) 45%,rgba(0,0,0,.75));z-index:-1}
+.top .stats div{border-top-color:rgba(255,255,255,.45)}
+.top .in{display:grid;gap:28px}
+.for{display:inline-block;background:var(--acc);color:#fff;font-weight:700;padding:4px 14px;border-radius:99px;margin-bottom:14px}
+.top h1{font-size:clamp(32px,5vw,52px);max-width:18ch}
+.top .lede{font-size:18px;max-width:58ch;margin-top:14px;opacity:.92}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:20px}
+.stats div{border-top:2px solid rgba(255,255,255,.45);padding-top:8px}
+.stats b{display:block;font-size:clamp(28px,3.4vw,38px);font-weight:900;line-height:1.1}
+.stats div{font-weight:500;font-size:15px}
+.fun{background:var(--bg);color:var(--ink);border-radius:18px;padding:clamp(16px,3vw,28px)}
+.fh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:end;margin-bottom:14px}
+.fh span{color:var(--mute);font-size:15px}
+.fh strong{font-size:clamp(22px,3vw,30px);font-weight:900;color:var(--c1)}
+.fh small{display:block;font-size:15px;color:var(--acc);font-weight:700}
+.fr{display:grid;grid-template-columns:minmax(7.5em,11em) minmax(0,1fr);gap:14px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.fl b{display:block;font-size:17px;font-weight:700}.fl span{font-size:14px;color:var(--mute);font-weight:300}
+.ft{display:flex;align-items:center;gap:10px}
+.ft i{display:block;height:30px;border-radius:6px;background:var(--c1);transform-origin:left;animation:grow .9s ease-out both}
+.fr:last-of-type .ft i{background:var(--acc)}
+.ft em{font-style:normal;font-weight:900;font-size:20px}
+.fn{font-size:13px;color:var(--mute);margin:10px 0 0}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(max-width:600px){.fr{grid-template-columns:1fr}.ft i{height:22px}}
+</style>
+<header class="band top"><div class="in">
+<div><h1>從陌生人到走進場館，每一關我們都管數字</h1><p class="lede">雲拓幫健身房做的事很單純：找到對的人、讓他留下聯絡方式、約他來體驗。每一關有數字、有做法、有真實案例和素材。</p>
+<div class="stats"><div><b>93 家</b>合作過的場館</div><div><b>31,075 筆</b>累計名單</div><div><b>2,126 位</b>累計成交客人</div></div></div>
+<div class="fun"><div class="fh"><span>案例 A・重訓健身房・新竹・2月的真實數字</span>
+<strong>成交金額 $807,877<small>＝廣告費的 29.2 倍</small></strong></div><div class="fr"><div class="fl"><b>名單</b><span>廣告帶進來</span></div><div class="ft"><i style="width:100.0%"></i><em>190</em></div></div><div class="fr"><div class="fl"><b>接通</b><span>接通率 83%</span></div><div class="ft"><i style="width:82.6%"></i><em>157</em></div></div><div class="fr"><div class="fl"><b>邀約</b><span>邀約率 25%</span></div><div class="ft"><i style="width:25.3%"></i><em>48</em></div></div><div class="fr"><div class="fl"><b>到場</b><span>到場率 79%</span></div><div class="ft"><i style="width:20.0%"></i><em>38</em></div></div><div class="fr"><div class="fl"><b>成交</b><span>成交率 76%</span></div><div class="ft"><i style="width:15.3%"></i><em>29</em></div></div>
+<p class="fn">廣告費 $27,692。人數取自場館月報，已匿名。</p></div>
+</div></header><style>.nav{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}.nav a{color:var(--ink);text-decoration:none;font-weight:700}.nav a:hover{color:var(--c1)}</style>
+<nav class="nav"><a href="#flow">整條流程</a><a href="#stages">每一關的做法</a><a href="#cases">真實案例</a><a href="#creative">素材</a><a href="#rhythm">上線與檢討</a></nav><style>
+.flow ol{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.flow ol>li{background:var(--c2);border-radius:14px;padding:18px;display:flex;flex-direction:column}
+.flow .who{font-size:14px;font-weight:700;color:var(--c1);margin:4px 0 8px}
+.flow ul{margin:0;padding-left:1.1em;font-size:16px;flex:1;font-weight:300}
+.flow .out{margin:12px 0 0;font-weight:900}
+.loop{margin-top:14px;border:2px dashed var(--c1);border-radius:14px;padding:14px 18px}
+@media(max-width:1000px){.flow ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.flow ol{grid-template-columns:1fr}}
+</style>
+<section class="band flow" id="flow"><div class="in">
+<h2>整條流程：四步，終點只有一個——場館的月營收</h2>
+<p class="sub">我們主要負責第 1、2 步，把人帶到場館門口；第 3 步是你的主場；第 4 步把漏掉的人撈回來，不用再花錢買一次名單。</p>
+<ol><li><h3>第 1 步・產名單</h3><p class="who">雲拓做</p><ul><li>Meta 廣告投放（FB／IG／Threads）</li><li>圖文素材不限量，短影音照季拍攝</li><li>A／B 測試，兩週換掉成本高的；每支素材加追蹤碼</li></ul><p class="out">→ 名單</p></li><li><h3>第 2 步・接住名單</h3><p class="who">雲拓＋場館</p><ul><li>表單和問卷先篩掉不適合的人</li><li>多管道輪流聯絡：電話→簡訊→LINE</li><li>話稿、陪跑工具、錄音檢討；可加選 Call Center 代打</li></ul><p class="out">→ 到場體驗</p></li><li><h3>第 3 步・你的主場</h3><p class="who">場館做</p><ul><li>教練現場帶體驗、成交</li><li>這一段我們不碰，但每週看數字</li><li>成交名單回傳給我們，讓廣告更準</li></ul><p class="out">→ 月營收</p></li><li><h3>第 4 步・撈回流失的人</h3><p class="who">雲拓給方法</p><ul><li>聯絡不上、沒到場 → 再行銷廣告＋簡訊</li><li>來了沒成交 → 用見證短影音再接觸</li><li>舊客沉睡 → 喚醒訊息</li></ul><p class="out">→ 同一批名單再跑一次</p></li></ol>
+<p class="loop"><b>越跑越便宜：</b>短影音和自然流量會累積信任，看過你的人越多，下一筆名單就越便宜——同樣的預算，換到更多名單。</p>
+</div></section><style>
+.st{background:var(--c2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;margin-top:20px}
+.grid article{background:var(--bg);border-radius:14px;padding:20px}
+.grid h3{display:flex;gap:10px;align-items:baseline;margin-bottom:10px}
+.grid h3 span{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c1);color:var(--on1);font-size:15px}
+.grid b{display:block;font-size:13px;color:var(--mute);font-weight:700;letter-spacing:.02em}
+.grid ul li{font-weight:300}
+.grid .q{background:color-mix(in srgb,var(--acc) 10%,transparent);border-radius:10px;padding:10px 12px}
+.grid .dl{margin:12px 0 2px}
+.grid ul{margin:0 0 12px;padding-left:1.1em}
+.grid .ok{border-left:4px solid var(--acc);padding-left:12px;margin:0;font-weight:500}
+.grid .ok b{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--mute)}
+.bench{background:var(--bg);border-radius:14px;padding:18px;margin-top:16px}
+</style>
+<section class="band st" id="stages"><div class="in">
+<h2>每一關：問題 → 做法 → 結果</h2>
+<p class="sub">數字掉在哪一格，就修哪一格。下面是我們在真實案場用過、有結果的做法。</p>
+<div class="grid"><article><h3><span>1</span>名單數・名單成本</h3>
+<p class="q"><b>常見問題</b>花了廣告費，名單卻不夠、或一筆很貴。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>A／B 測試：同一筆錢分給好幾組圖文和短影音，每兩週把成本高的換掉。</li><li>成本一往上就補新素材；把便宜的切角複製一份（例如標題寫出「某某地區」、動態和靜態混搭）。</li><li>每支素材加追蹤碼，每個到場的人回頭查是哪一支帶來的，好的再加碼。</li></ul>
+<p class="ok"><b>案例 A</b>按摩包廂影片每筆 $150–168、女生訓練影片 $150、男生 $142；素材疲乏就換一輪，成本又降回來。</p></article><article><h3><span>2</span>名單品質：只留真的有興趣的</h3>
+<p class="q"><b>常見問題</b>有人只是隨手填、不是本人填、住太遠，打過去白忙一場。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>表單加篩選題（地區、目標、可以來的時段、預計什麼時候到場），不適合的人自己離開。</li><li>廣告用「限量計畫」當入口：想改變的人自己對號入座。</li><li>把約不到的原因一筆筆記下來（地點太遠、非本人填寫、空號），每兩週回報給行銷調整受眾。</li></ul>
+<p class="ok"><b>案例 A</b>老闆跑了半年後，自己要求表單再加一題「你預計什麼時候到場體驗？」</p></article><article><h3><span>3</span>成交名單回傳：讓廣告越投越準</h3>
+<p class="q"><b>常見問題</b>廣告只知道誰填了表，不知道誰真的成交。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>場館每月給我們成交名單（年齡、性別、住多遠、為什麼買）。</li><li>把成交客的樣子整理出來，回頭改受眾和素材，讓 Meta 去找更多像他們的人。</li><li>合作結束，所有名單資料完整交回給你。</li></ul>
+<p class="ok"><b>案例 A</b>成交的人多是 40–50 歲女性，廣告組就往這群人集中，預算女 7：男 3。</p></article><article><h3><span>4</span>接通率：打得到人</h3>
+<p class="q"><b>常見問題</b>名單進來隔太久才打，對方早就忘記自己填過。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>名單進來越快打越好，我們每週追蹤「幾分鐘內接手」。</li><li>打不到就換管道：電話 → 簡訊 → LINE → Messenger → Email 輪流試。</li><li>場館沒人手打電話，可以改走 LINE 預約，或加選 Call Center 由我們代打。</li></ul>
+<p class="ok"><b>案例 A</b>最好的月份接通率 83%（190 筆接通 157 筆）。</p></article><article><h3><span>5</span>邀約率：約得出來</h3>
+<p class="q"><b>常見問題</b>打通了，但對方說「我再想想」或「先問價格」。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>客製話稿：先問需求，再約時間，不急著報價。</li><li>邀約用二選一：「週五下午還是下週一晚上？」比「你什麼時候有空」更容易約到。</li><li>方案設計：用限量、體驗價、每月扣款，讓第一次體驗的門檻變低。</li></ul>
+<p class="ok"><b>案例 A</b>11 個月邀約率 12–25%，最高的月份 48 位邀約、38 位到場。</p></article><article><h3><span>6</span>到場率：約了會來</h3>
+<p class="q"><b>常見問題</b>約好了卻沒出現，場館的時段白白空著。</p>
+<p class="dl"><b>我們的做法</b></p><ul><li>先付體驗費：先付一點點錢的人，幾乎都會出現。</li><li>LINE 官方帳號改造：預約後自動傳時間、地點和提醒。</li><li>沒來的人不放掉：用再行銷廣告和簡訊把他找回來，同一批名單再跑一次。</li></ul>
+<p class="ok"><b>案例 A</b>11 月邀約 27 位、到場 25 位（93%）。</p></article></div>
+<div class="bench"><h3>我們每兩週對的數字</h3><p class="sub" style="margin:4px 0 8px">低標是一定要守住的線，均標是做得好的場館平常的水準。</p>
+<div class="scroll"><table><thead><tr><th>指標</th><th>低標</th><th>均標</th><th>備註</th></tr></thead><tbody><tr><td>名單成本</td><td class="nw">300 元以內</td><td class="nw">150–250 元</td><td>越跑越便宜</td></tr><tr><td>接通率</td><td class="nw">50%</td><td class="nw">70%</td><td></td></tr><tr><td>邀約率</td><td class="nw">20%</td><td class="nw">32%</td><td></td></tr><tr><td>到場率</td><td class="nw">50%</td><td class="nw">76–78%</td><td></td></tr><tr><td>成交率</td><td class="nw">30%</td><td class="nw">—</td><td>場館主場</td></tr></tbody></table></div></div>
+</div></section><style>
+.case{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,28px);margin-top:20px}
+.case .tag{color:var(--c1);font-weight:700;margin:0 0 2px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin:14px 0}
+.kpi div{background:var(--c2);border-radius:10px;padding:10px 12px;font-size:14px}
+.kpi b{display:block;font-size:clamp(20px,2.4vw,26px);font-weight:900}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px}
+.bh{font-weight:700;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.bh span{font-weight:400;font-size:14px;color:var(--mute)}
+.br{display:grid;grid-template-columns:6.2em minmax(0,1fr) 4.6em;gap:10px;align-items:center;font-size:15px;padding:3px 0}
+.br div{position:relative;height:18px}
+.br div::after{content:"";position:absolute;top:-3px;bottom:-3px;left:var(--ten);border-left:2px dashed var(--mute)}
+.br i{display:block;height:100%;border-radius:4px;background:color-mix(in srgb,var(--c1) 45%,var(--bg))}
+.br i.hi{background:var(--c1)}
+.br b{text-align:right}
+.open{background:color-mix(in srgb,var(--acc) 12%,transparent);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:15px}
+.open b{display:block;font-size:14px;color:var(--acc)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;font-size:14px}
+.facts div{border-top:2px solid var(--c1);padding-top:6px}.facts b{display:block;color:var(--mute);font-size:13px}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--c1)}
+.tl li{position:relative;padding:0 0 12px 16px;font-size:15px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--c1)}
+.tl li:last-child::before{background:var(--acc)}
+.tl b{display:block;color:var(--c1);font-weight:700;font-size:16px}.tl p{margin:0;font-weight:300}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.gal figure{margin:0;background:var(--c2);border-radius:12px;padding:10px}
+.gal img{border-radius:8px;width:100%}
+.gal figcaption{font-size:14px;margin-top:8px;font-weight:300}
+@media(max-width:900px){.two{grid-template-columns:1fr}}@media(max-width:600px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cases"><div class="in">
+<h2>真實案例：攤開每個月的數字和做法</h2>
+<p class="sub">投資報酬率＝當月成交金額 ÷ 當月廣告費。案例已匿名，不放品牌名稱、對話截圖和客戶個資。</p>
+<article class="case" id="case-A">
+<header><p class="tag">案例 A・重訓健身房・新竹</p><h3>一家店、兩種客人：女生減脂、男生增肌</h3></header>
+<div class="kpi"><div><b>18.8 倍</b>整段平均</div><div><b>11 / 11</b>個月超過 10 倍</div><div><b>178 位</b>成交</div><div><b>$5,726,606</b>成交金額</div></div>
+<div class="two">
+<div class="bars" style="--ten:34.3%"><p class="bh">每月成交金額是廣告費的幾倍<span>虛線＝10 倍</span></p><div class="br"><span class="nw">12/20–1/31</span><div><i style="width:71.6%" class="hi"></i></div><b class="nw">20.9 倍</b></div><div class="br"><span class="nw">2月</span><div><i style="width:100.0%" class="hi"></i></div><b class="nw">29.2 倍</b></div><div class="br"><span class="nw">4月</span><div><i style="width:35.2%" class="hi"></i></div><b class="nw">10.3 倍</b></div><div class="br"><span class="nw">5月</span><div><i style="width:50.7%" class="hi"></i></div><b class="nw">14.8 倍</b></div><div class="br"><span class="nw">6月</span><div><i style="width:97.8%" class="hi"></i></div><b class="nw">28.5 倍</b></div><div class="br"><span class="nw">7月</span><div><i style="width:80.0%" class="hi"></i></div><b class="nw">23.3 倍</b></div><div class="br"><span class="nw">8月</span><div><i style="width:40.8%" class="hi"></i></div><b class="nw">11.9 倍</b></div><div class="br"><span class="nw">9月</span><div><i style="width:52.0%" class="hi"></i></div><b class="nw">15.2 倍</b></div><div class="br"><span class="nw">10月</span><div><i style="width:43.5%" class="hi"></i></div><b class="nw">12.7 倍</b></div><div class="br"><span class="nw">11月</span><div><i style="width:70.7%" class="hi"></i></div><b class="nw">20.6 倍</b></div><div class="br"><span class="nw">12月</span><div><i style="width:58.9%" class="hi"></i></div><b class="nw">17.2 倍</b></div>
+<div class="facts"><div><b>成交客群</b>40–50 歲女性為主，2 月 29 位成交裡 27 位是女生</div><div><b>名單成本</b>每筆 $142–$277，11 個月都在 300 元內</div><div><b>接通率</b>最高 83%（190 筆接通 157 筆）</div></div></div>
+<div><p class="bh">問題 → 做法 → 結果</p><ol class="tl"><li><b>問題</b><p>男生女生要的不一樣，同一支廣告兩邊都打不準；名單進來後，場館分不出誰是來減脂、誰是來增肌。</p></li><li><b>做法 1・受眾分開投</b><p>同一個帳號開兩個廣告組：女生 25–64 歲、場館 3 公里內，預算 7 成；男生 3 成。每組各自的素材、各自的文案。</p></li><li><b>做法 2・用「限量計畫」當入口</b><p>廣告不賣會籍，賣「6 週計畫，限 10 位」。想改變的人會自己對號入座，沒決心的人不會填。</p></li><li><b>做法 3・每週回報哪支素材帶來人</b><p>按摩包廂影片每筆名單約 $150–168、女生訓練影片組圖約 $150、男生約 $142。成本一升就補新素材：運動按摩素材換一輪，成本又降回來。</p></li><li><b>做法 4・老闆自己加題</b><p>跑了半年後，老闆主動要求表單多一題「你預計什麼時候到場體驗？」——用來先篩出近期會來的人。</p></li><li><b>結果</b><p>11 個月，每個月成交金額都在廣告費 10 倍以上；最好的一個月 29 位成交、27 位是女生。</p></li></ol></div>
+</div>
+<p class="bh" style="margin-top:18px">實際投放的素材<span>品牌名稱、頭像、連結已打碼</span></p>
+<div class="gal"><figure><img src="img/fu_ad1.jpg" alt="" loading="lazy"><figcaption>女生組素材：地區＋「打造女生理想體態」＋ 6 週減脂挑戰</figcaption></figure><figure><img src="img/fu_ad2.jpg" alt="" loading="lazy"><figcaption>免費一對一體驗：個人化指導、科學化訓練、全方位雕塑</figcaption></figure></div>
+</article>
+</div></section><style>
+.cr{position:relative;color:#fff;background:#222 url(img/bg_gym.jpg) center/cover no-repeat;isolation:isolate}
+.cr::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,#1f3a5f 80%,#000);opacity:.88;z-index:-1}
+.cr ul{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.cr li{border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.25);border-radius:12px;padding:14px}
+.cr li b{display:block;font-size:18px;margin-bottom:4px;font-weight:700}
+.cr li{font-weight:300}
+.cr .sub{color:inherit;opacity:.88}
+</style>
+<section class="band cr" id="creative"><div class="in">
+<h2>素材怎麼拍：對準住在場館 3 公里內、想變健康或變好看的人</h2>
+<p class="sub">廣告用「真實案例」和「解決具體問題」的內容，最容易找到會來的人；知識型內容放自然流量，慢慢累積信任。</p>
+<ul><li><b>學員改變故事</b>真實學員講前後差別，最適合放廣告。</li><li><b>教練和學員互動</b>讓人看到教練怎麼帶，降低第一次來的壓力。</li><li><b>場館特色</b>器材、空間、離捷運多近，一眼看懂跟別家哪裡不同。</li><li><b>限量計畫</b>6 週計畫限 10 位：讓想改變的人自己對號入座。</li><li><b>常見問題</b>腰痠、久坐、減脂卡關——當自然流量，慢慢建立信任。</li></ul>
+<p style="margin-top:14px">影片多在 1 分鐘內。拍攝前我們給訪談問題；拍完看哪個切角帶來到場和成交，再照它拍下一批。</p>
+</div></section><style>
+.rh .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.rh .tl2{list-style:none;padding:0;margin:14px 0 0;border-left:3px solid var(--c1)}
+.rh .tl2 li{padding:6px 0 10px 18px;position:relative}
+.rh .tl2 li::before{content:"";position:absolute;left:-8px;top:13px;width:13px;height:13px;border-radius:50%;background:var(--c1)}
+.rh .tl2 li:nth-child(5)::before{background:var(--acc)}
+.rh .tl2 span{display:block;font-size:14px;color:var(--mute)}
+.gv{margin:14px 0 0;padding-left:1.1em}.gv li{margin-bottom:8px}
+@media(max-width:760px){.rh .in{grid-template-columns:1fr}}
+</style>
+<section class="band rh" id="rhythm"><div class="in">
+<div><h2>上線要多久</h2><p class="mute">從簽約起算，約 3 週廣告上線。實際日期以雙方確認為準。</p><ol class="tl2"><li><span class="nw">第 0 天</span><b>簽約</b></li><li><span class="nw">第 1–5 個工作天</span><b>前置會議、填問卷、開權限</b></li><li><span class="nw">第 6–10 個工作天</span><b>啟動會議，訂行銷方向；話稿開始寫</b></li><li><span class="nw">第 11–14 個工作天</span><b>做素材、設定廣告、訓練邀約人員</b></li><li><span class="nw">第 15 個工作天</span><b>廣告上線，同一天打出第一通電話</b></li><li><span class="nw">第 25 個工作天</span><b>第一次雙週回顧</b></li></ol></div>
+<div><h2>你會固定拿到什麼</h2><p class="mute">不是只給你名單，而是陪你看每一格數字。</p><ul class="gv"><li>每兩週：名單、接通、邀約、到場、成交，一張表看完</li><li>每月：成效會議，數字掉在哪格就修哪格，寫下下一步</li><li>每月：成交名單和「約不到的原因」整理</li><li>合作結束：名單和廣告資料完整交回給你</li></ul></div>
+</div></section><style>
+.ft2{background:var(--c2)}
+.ft2 h2{max-width:22ch}
+.ft2 small{display:block;color:var(--mute);margin-top:16px;font-size:13px}
+</style>
+<footer class="band ft2"><div class="in">
+<h2>為什麼值得：每一塊錢花在哪、帶回什麼，都攤在你面前</h2>
+<p class="sub">我們不保證爆量，但保證每兩週跟你對一次數字，找出卡在哪一關、怎麼修。</p>
+<small>數字來源：各合作場館的月報與統計表，人數與金額依場館回報；牙醫案例廣告費以每月儲值金額計。投資報酬率只計廣告費。過去成績是參考，不代表成效承諾。雲拓數位 Wintour Digital</small>
+</div></footer>
+</body></html>
