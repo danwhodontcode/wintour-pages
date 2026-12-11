@@ -29,6 +29,17 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
+.fl{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:14px 0 18px;padding:0;list-style:none}
+.fl li{flex:1 1 0;min-width:120px;background:var(--bg);border:2px solid var(--c1);border-radius:14px;padding:10px 12px 10px 14px;position:relative;font-size:14px;line-height:1.45;color:var(--mute)}
+.fl li b{display:block;font-size:17px;font-weight:900;color:var(--ink);line-height:1.3}
+.fl li i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--c1);color:var(--on1);font-size:12px;font-weight:700;margin-bottom:4px}
+.fl li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:10px;height:10px;background:var(--bg);border-top:2px solid var(--c1);border-right:2px solid var(--c1);transform:translateY(-50%) rotate(45deg);z-index:1}
+.fl li.end{background:var(--c1);color:var(--on1)}.fl li.end b{color:var(--on1)}.fl li.end i{background:var(--on1);color:var(--c1)}
+.flt{font-size:13px;font-weight:700;color:var(--acc);margin:10px 0 -8px;letter-spacing:.04em}
+.ln2{margin:14px 0 18px;display:grid;gap:8px}.ln2>div{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:stretch}
+.ln2 .tag{background:var(--acc);color:#fff;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:16px;text-align:center;padding:6px}.ln2 .fl{margin:0}
+@media(max-width:700px){.fl{display:grid;grid-template-columns:1fr 1fr}.fl li{min-width:0}.fl li:not(:last-child)::after{display:none}.ln2>div{grid-template-columns:1fr}}
+</style><style>
 .top{position:relative;color:#fff;background:#222 url(img/bg_pilates.jpg) center/cover no-repeat;isolation:isolate}
 .top::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,#5b3a4a 70%,#000) ,color-mix(in srgb,#5b3a4a 35%,transparent) 45%,rgba(0,0,0,.75));z-index:-1}
 .top .in{display:grid;gap:28px}
@@ -80,7 +91,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 <div class="grp"><h3>③ 結果<small>最後帶回多少營收</small></h3><div class="row"><div class="cc "><span>成交數</span><b>48 位</b><em>到場的人裡 40% 成交</em></div><i>×</i><div class="cc "><span>平均客單價</span><b>$28,947</b><em>每位成交客人平均付多少</em></div><i>＝</i><div class="cc hl"><span>成交金額</span><b>$1,389,462</b><em>廣告費的 47.3 倍</em></div></div></div>
 </div></section><style>.kg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}.kc{background:var(--c2);border-radius:14px;padding:14px 16px}.kc span{font-size:13px;font-weight:700;color:var(--acc)}.kc b{display:block;font-size:20px;font-weight:900}.kc ul{margin:6px 0 0;padding-left:1.1em;font-size:15px}@media(max-width:900px){.kg{grid-template-columns:1fr}}</style>
 <section class="band" id="kickoff"><div class="in">
-<h2>開案：先開兩場會，把話講在前面</h2>
+<h2>開案：先開兩場會，把話講在前面</h2><p class="flt">先看圖：開案怎麼走</p><ol class="fl"><li class=""><i>1</i><b>前置會議</b>問清楚現況和目標</li><li class=""><i>2</i><b>做完三件事</b>權限、驗證、素材</li><li class=""><i>3</i><b>啟動會議</b>講好分工和 90 天</li><li class=""><i>4</i><b>廣告上線</b>名單開始進來</li><li class="end"><i>5</i><b>每月回報</b>一起看數字</li></ol>
 <p class="sub">很多合作不順，是因為一開始沒講清楚誰做什麼、什麼時候看什麼數字。所以每個案子都由專案經理帶著走這三場會。</p>
 <div class="kg"><div class="kc"><span>開案前</span><b>前置會議</b><ul><li>問清楚：主力方案、價格、現在的營收、三個月想到哪裡。</li><li>交代三件事：廣告帳號權限、粉專驗證、上傳素材。三件沒做完，啟動會議就先不開。</li><li>操作教學都放在群組記事本，隨時查得到。</li></ul></div><div class="kc"><span>開案時</span><b>啟動會議</b><ul><li>講好 90 天怎麼走：第 1 個月是廣告的學習期，名單成本偏高是正常的；第 2 個月照數字調；第 3 個月總檢討。</li><li>講好誰管哪一段：贏拓管曝光到名單，場館管聯絡到成交。</li><li>廣告費直接儲值在廣告帳戶，和服務費分開。</li></ul></div><div class="kc"><span>開案後</span><b>每月回報會議</b><ul><li>場館每月把聯絡和成交的狀況填進同一張表。</li><li>走電話名單的，交 3–5 通通話錄音，我們聽完才知道卡在哪。</li><li>一起看數字：問題在廣告端，還是在聯絡端。</li></ul></div></div>
 </div></section><style>
@@ -111,7 +122,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 .bc{list-style:none;margin:0;counter-reset:n}.bc li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}.bc li:last-child{border:0;font-weight:700}.bc span{color:var(--mute)}
 @media(max-width:900px){.mb{grid-template-columns:1fr}}@media(max-width:560px){.bk{grid-template-columns:1fr}}
 </style><section class="band" id="qty"><div class="in">
-<h2>名單數量：花多少錢、換到幾個人</h2>
+<h2>名單數量：花多少錢、換到幾個人</h2><p class="flt">先看圖：這一段我們做什麼</p><ol class="fl"><li class=""><i>1</i><b>倒推</b>要幾筆名單才夠</li><li class=""><i>2</i><b>做入口</b>讓人願意留資料</li><li class=""><i>3</i><b>做素材</b>多支一起測</li><li class=""><i>4</i><b>每週換</b>貴的關、便宜的留</li><li class="end"><i>5</i><b>名單又多又便宜</b>這一段的目標</li></ol>
 <p class="sub">這一半是廣告和素材的事，全部由贏拓的行銷團隊執行。我們每週都在群組裡監控、回報素材的數字，所以每一個動作都是「先看到什麼，才決定做什麼」。不管名單走 LINE 還是電話，做法都一樣。</p>
 <article class="mt" id="m-cost">
 <header><span class="no">1</span><div><h3>名單成本</h3><p>買到一筆聯絡方式（或一位 LINE 好友），要花多少廣告費。</p></div></header>
@@ -149,7 +160,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 @media(max-width:900px){.vd .two2,.tg3w{grid-template-columns:1fr}}
 </style>
 <section class="band vd" id="video"><div class="in">
-<h2>素材：名單成本降不降得下來，看的是素材</h2>
+<h2>素材：名單成本降不降得下來，看的是素材</h2><p class="flt">先看圖：素材怎麼來、怎麼用</p><ol class="fl"><li class=""><i>1</i><b>選題</b>先查什麼題目會中</li><li class=""><i>2</i><b>做出來</b>快剪＋到現場拍</li><li class=""><i>3</i><b>每支一條連結</b>知道誰帶來名單</li><li class=""><i>4</i><b>上線測</b>多支同時跑</li><li class="end"><i>5</i><b>留好的、換貴的</b>每週一次</li></ol>
 <p class="sub">廣告後台能調的有限，真正拉開差距的是素材本身。我們做的影片分兩種，做法和用途不一樣：一種是行銷團隊用現成畫面剪的「廣告影片素材」，一種是攝影團隊到現場拍的「短影音」。對象是25–50 歲、想改善體態和痠痛的女性。</p>
 <div class="vk"><div><span>第一種</span><b>廣告影片素材</b><p>像用家裡現有的菜快炒：場館給畫面，行銷團隊剪。快、多、每週換。</p></div>
 <div><span>第二種</span><b>短影音</b><p>像請廚師到家裡辦桌：從腳本、到現場拍、精修、剪輯，一條龍做完。</p></div></div>
@@ -191,7 +202,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 @media(max-width:900px){.wk2{grid-template-columns:1fr}}
 </style>
 <section class="band wkb" id="weekly"><div class="in">
-<h2>每週四：行銷數據統整</h2>
+<h2>每週四：行銷數據統整</h2><p class="flt">先看圖：每週都跑一圈</p><ol class="fl"><li class=""><i>1</i><b>收數字</b>每個場館的名單成本</li><li class=""><i>2</i><b>對目標</b>在不在目標內</li><li class=""><i>3</i><b>找原因</b>哪支素材變貴</li><li class=""><i>4</i><b>處理</b>關掉、移預算、補新的</li><li class=""><i>5</i><b>下週再看</b>一直重複</li></ol>
 <p class="sub">我們不是月底才看報表。每週四行銷團隊會把每個場館的數字對一次：哪支素材的名單成本在目標內、哪支要關、下一步做什麼。下面是實際的紀錄（品牌已隱去）。</p>
 <div class="wk"><p class="bh">這幾週的統整紀錄<span>看到什麼 → 怎麼處理</span></p><ol class="lg"><li><span class="st s0">達標</span><div><b>健身房</b><p>重測兩支過去的冠軍素材，名單成本都在 $153–154。</p><p class="act">→ 其中一張圖改字後重新上線，標題和文案同步更新。</p></div></li></ol></div>
 <div class="wk"><p class="bh">三個場館・每週回報的名單成本<span>目標：每筆 300 元以內</span></p><div class="scroll"><table class="wt"><thead><tr><th>場館</th><th>11 月累計到第 3 週</th><th>11 月整月</th><th>12 月第 1 週</th><th></th></tr></thead><tbody><tr><td>健身房 A</td><td><b>$205</b><small>112 筆</small></td><td><b>$210</b><small>143 筆</small></td><td><b>$152</b><small>39 筆</small></td><td class="ok">在目標內</td></tr><tr><td>健身房 B</td><td><b>$245</b><small>79 筆</small></td><td><b>$257</b><small>101 筆</small></td><td><b>$197</b><small>29 筆</small></td><td class="ok">在目標內</td></tr><tr><td>拳擊館</td><td><b>$166</b><small>120 筆</small></td><td><b>$178</b><small>148 筆</small></td><td><b>$252</b><small>21 筆</small></td><td class="ok">在目標內</td></tr></tbody></table></div></div>
@@ -202,7 +213,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 @media(max-width:900px){.of4{grid-template-columns:1fr 1fr}.ofo{grid-template-columns:1fr}}@media(max-width:480px){.of4{grid-template-columns:1fr}}
 </style>
 <section class="band" id="offer"><div class="in">
-<h2>方案設計：方案好，廣告才好包裝</h2>
+<h2>方案設計：方案好，廣告才好包裝</h2><p class="flt">先看圖：方案和廣告怎麼連在一起</p><ol class="fl"><li class=""><i>1</i><b>客人想要什麼</b>四件事</li><li class=""><i>2</i><b>設計入口</b>名字、價格、名額</li><li class=""><i>3</i><b>廣告好寫</b>有東西可以講</li><li class=""><i>4</i><b>現場推長約</b>拿掉太便宜的</li><li class="end"><i>5</i><b>每位付得更多</b>客單價變高</li></ol>
 <p class="sub">廣告是包裝紙，方案是裡面的禮物。禮物本身沒吸引力，包裝再漂亮也沒人拆。所以開案時我們會跟你一起看方案，目的有兩個：讓廣告更好寫、讓每位客人付的金額更高。</p>
 <h3>客人心裡會問的四件事，每一件都會變成廣告的寫法</h3>
 <ul class="of4"><li><span>想要的結果</span><b>他最後會變成什麼樣子？</b><p>廣告標題直接講結果，不講設備。</p></li><li><span>相信做得到</span><b>憑什麼相信你做得到？</b><p>素材放學員見證、教練和現場畫面。</p></li><li><span>等多久</span><b>多久看得到改變？</b><p>方案取名帶期限，例如「6 週挑戰」。</p></li><li><span>麻不麻煩</span><b>要花多少力氣？</b><p>寫清楚離哪裡近、怎麼約、要帶什麼。</p></li></ul>
@@ -212,7 +223,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 <div class="b0"><span>9 月</span><b>$28,947／位</b></div>
 <div class="b1"><span>我們做了</span>從成交名單看出低價方案太多。11 月拿掉 4,000 元以下的方案，改成 6+6 長約；之後再推一對一包套。</div>
 <div class="b2"><span>11 月</span><b>$51,156／位</b></div></div></div>
-<p class="ofn">這套做法參考 Alex Hormozi《$100M Offers》的方案設計方法。價格和方案內容由場館決定，我們提供建議和行銷上的包裝。</p>
+<p class="ofn">價格和方案內容由場館決定，我們提供建議和行銷上的包裝。</p>
 </div></section><style>
 .ql{background:var(--c2)}.cmp{background:var(--bg);border-radius:14px;padding:6px 18px;margin-top:8px}
 .cmp table{border-collapse:collapse;width:100%}.cmp th,.cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -227,7 +238,9 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 .rm span{background:#f4f1ea;padding:14px 10px;text-align:center;font-size:13px;color:#555}.rm b{display:block;font-size:16px;color:#222}
 </style>
 <section class="band ql" id="qual"><div class="in">
-<h2>名單質量：先分清楚，名單走哪一條路</h2>
+<h2>名單質量：先分清楚，名單走哪一條路</h2><p class="flt">先看圖：同一支廣告，兩條路</p><div class="ln2">
+<div><div class="tag">LINE 官方</div><ol class="fl"><li class=""><i>1</i><b>加好友</b>廣告點了直接加</li><li class=""><i>2</i><b>歡迎訊息</b>價格、按鈕一次給</li><li class=""><i>3</i><b>自己預約</b>在 LINE 裡約好</li><li class=""><i>4</i><b>課前提醒</b>自動傳</li><li class="end"><i>5</i><b>到場</b>人來了</li></ol></div>
+<div><div class="tag">電話名單</div><ol class="fl"><li class=""><i>1</i><b>填問卷</b>留電話和需求</li><li class=""><i>2</i><b>打電話</b>場館或 Call Center</li><li class=""><i>3</i><b>約時間</b>電話裡約好</li><li class=""><i>4</i><b>加 LINE 確認</b>時間地點留文字</li><li class="end"><i>5</i><b>到場</b>人來了</li></ol></div></div>
 <p class="sub">同樣是廣告帶進來的人，走 LINE 和走電話是兩套完全不同的做法，要看的數字也不一樣。開案時我們會先跟你決定走哪一條。</p>
 <div class="cmp scroll"><table><thead><tr><th></th><th>路線一・LINE 官方帳號</th><th>路線二・電話名單</th></tr></thead><tbody><tr><th>客人怎麼走</th><td>廣告 → 加 LINE → 自己預約</td><td>廣告 → 填問卷留電話 → 有人打給他</td></tr><tr><th>看哪些數字</th><td>好友數 → 預約率 → 到場率</td><td>名單數 → 接通率 → 邀約率 → 到場率</td></tr><tr><th>適合誰</th><td>場館沒人手打電話；體驗價低、客人願意自己約</td><td>客單價高、需要先聊過才會來；有人可以即時回撥</td></tr><tr><th>質量靠什麼</th><td>LINE 裡的六個環節：歡迎訊息到自動跟進</td><td>問卷篩選、預約系統、開口的第一句話</td></tr></tbody></table></div>
 </div></section>
@@ -310,7 +323,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 </style>
 <section class="band cc2" id="cc"><div class="in">
 <span class="tagx">加選服務</span>
-<h2>Call Center：電話這一段，也可以交給我們</h2>
+<h2>Call Center：電話這一段，也可以交給我們</h2><p class="flt">先看圖：Call Center 接手後怎麼跑</p><ol class="fl"><li class=""><i>1</i><b>名單進來</b>馬上通知</li><li class=""><i>2</i><b>照話稿打</b>邊打邊看工具</li><li class=""><i>3</i><b>簡訊跟進</b>沒接的再追</li><li class=""><i>4</i><b>約好時間</b>寫進紀錄</li><li class="end"><i>5</i><b>聽錄音檢討</b>下次打得更好</li></ol>
 <p class="sub">這是另外加選的服務，不包含在行銷服務裡。走電話名單、但場館沒有人手或約不下來時，由贏拓的 Call Center 接手。</p>
 <div class="cc6"><div><b>客製話稿</b>照你的方案寫七段話稿：建立連結、了解現況、覺察問題、想像未來、不解決會怎樣、過渡、確認邀約。</div><div><b>邀約陪跑工具</b>話稿做成邊打電話邊看的操作頁。客人說什麼、下一句接什麼，一點就有。</div><div><b>公版簡訊</b>名單一進來先發簡訊（我們是誰、為什麼打給你），陌生號碼才有人接。</div><div><b>即時通知</b>新名單、邀約、改約、到場，即時通知到合作群組。</div><div><b>錄音檢討</b>每通錄音，逐通指出斷在哪一句、下次怎麼講。</div><div><b>代打邀約</b>由贏拓的邀約專員直接打，場館只要等客人到場。</div></div>
 <div class="ccf"><figure class="shot"><img src="img/tool1.jpg" alt="" loading="lazy"><figcaption>邀約陪跑工具：上排是七個階段，下方是客人常見回應和接法。</figcaption></figure><figure class="shot"><img src="img/toolobj.jpg" alt="" loading="lazy"><figcaption>客人說「太貴了」「我自己練就好」，點開就有接法。</figcaption></figure><figure class="shot"><img src="img/tool7.jpg" alt="" loading="lazy"><figcaption>「確認邀約」五件事：時間、地點、帶什麼、加 LINE、請他親口承諾。</figcaption></figure><figure class="shot"><img src="img/toolafter.jpg" alt="" loading="lazy"><figcaption>掛電話之後的檢查表和確認訊息範本。</figcaption></figure><figure class="shot"><img src="img/hb03.jpg" alt="" loading="lazy"><figcaption>邀約培訓手冊：收到名單後幾分鐘內打，接通率差很多。</figcaption></figure><figure class="shot mock"><div class="rv">
@@ -328,7 +341,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 .rs table{border-collapse:collapse;width:100%;font-size:16px}.rs th,.rs td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}.rs th{font-size:14px;color:var(--mute)}
 </style>
 <section class="band rs" id="result"><div class="in">
-<h2>結果：成交數、成交金額、平均客單價</h2>
+<h2>結果：成交數、成交金額、平均客單價</h2><p class="flt">先看圖：最後看這條算式</p><ol class="fl"><li class=""><i>1</i><b>成交數</b>幾位付錢</li><li class=""><i>2</i><b>× 平均客單價</b>每位付多少</li><li class=""><i>3</i><b>＝ 成交金額</b>這個月收進來的</li><li class=""><i>4</i><b>÷ 廣告費</b>花出去的</li><li class="end"><i>5</i><b>＝ 投資報酬率</b>花 1 元回來幾元</li></ol>
 <p class="sub">前面五個數字顧好，最後看的是這三個。</p>
 <div class="r3"><div><b>成交數</b>到場的人裡，最後有幾位買單。</div><div><b>平均客單價</b>成交金額 ÷ 成交數。每位新客人平均付多少。</div><div><b>成交金額</b>成交數 × 平均客單價。拿它除以廣告費，就是投資報酬率。</div></div>
 <div class="box"><p class="lb" style="margin-top:0">這一段贏拓會做的事</p><ul class="we"><li>成交名單回傳：每月把成交客人的樣子（年齡、性別、住多遠、為什麼買）整理出來，回頭改受眾和素材，讓廣告去找更多像他們的人。</li><li>方案建議：從成交名單看哪種方案好賣（限量、體驗價、每月扣款），調整廣告的入口。</li><li>每兩週對數字：成交金額掉了，先看是名單少了、約不到，還是來了沒買，再決定修哪一段。</li></ul></div>
@@ -367,7 +380,7 @@ p{margin:0 0 10px}img{max-width:100%;display:block}
 @media(max-width:900px){.two{grid-template-columns:1fr}}@media(max-width:600px){.facts{grid-template-columns:1fr}}
 </style>
 <section class="band" id="cases"><div class="in">
-<h2>真實案例：攤開每個月的數字和做法</h2>
+<h2>真實案例：攤開每個月的數字和做法</h2><p class="flt">先看圖：每個案例怎麼讀</p><ol class="fl"><li class=""><i>1</i><b>原本的問題</b>卡在哪</li><li class=""><i>2</i><b>我們做了什麼</b>一步一步</li><li class=""><i>3</i><b>每月數字</b>廣告費到成交</li><li class="end"><i>4</i><b>投資報酬率</b>回來幾倍</li></ol>
 <p class="sub">投資報酬率＝當月成交金額 ÷ 當月廣告費。案例已匿名，不放品牌名稱、對話截圖和客戶個資。</p>
 <article class="case" id="case-B">
 <header><p class="tag">案例 B・皮拉提斯・桃園<span class="pathtag">LINE 官方</span></p><h3>新館開幕，從零到課表排滿</h3></header>
