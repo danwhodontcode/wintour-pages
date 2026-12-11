@@ -5,7 +5,7 @@
 <meta name="robots" content="index,follow">
 <meta name="color-scheme" content="light only">
 <meta name="claude:search" content="一頁式服務流程提案：把廣告費到營收拆成名單數量、名單質量、結果三段；名單質量分成 LINE 官方帳號和電話名單兩條路線，各自說明行銷端會做的事，配上 LINE 流程範本、問卷與預約系統示意、陪跑工具畫面、匿名案例每月數字和打碼廣告素材。像一份給老闆看的提案網頁。">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;700;900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Noto+Serif+TC:wght@500;600;700&family=Schibsted+Grotesk:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE 給老闆看的提案：清楚、可信，像一份好報告
    IDEA 一張訓練課表：一關一關往前，每關都有數字和證據
@@ -570,6 +570,98 @@ body .fl li i,body .no,body .metric header .no,body .pl i{display:inline-flex!im
 .mb.one .odr,.mb .odr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}.mb .odr li{margin:0}
 .two,.vd .two2,.lr2{align-items:start}
 </style>
+<style>
+/* ───── Wintour Design System：安靜權威（暖米、近黑、單一磚紅） ───── */
+:root{--bg:#F2EDE3!important;--surface:#F8F4EC;--c2:#EAE3D6!important;--ink:#2B2620!important;--mute:#6F665A!important;--line:#D9D0C0!important;--c1:#1E1A15!important;--on1:#F2EDE3!important;--acc:#C35452!important;--deep:#14110D;--rose:#B5715F;
+--serif:"Newsreader","Noto Serif TC",Georgia,serif;--sans:"Schibsted Grotesk","Noto Sans TC",system-ui,sans-serif;--r-sm:6px;--r-md:10px;--r-lg:14px;--dur:240ms;--ease:cubic-bezier(.2,.7,.2,1)}
+html,body{background:var(--bg)!important;color:var(--ink)!important;font-family:var(--sans)!important;font-weight:400}
+body *{font-family:inherit}
+body h1,body h2,body .nwb b,body .crbig b,body .crba b{font-family:var(--serif)!important;font-weight:600!important;letter-spacing:0!important}
+body h3,body .bh,body .tk b,body .kc b,body .vk b,body .crow h3,body .metric header b{font-family:var(--serif)!important;font-weight:600!important}
+body b,body strong,body summary{font-weight:600}
+body em,body i{font-style:normal}
+/* 區段底色：一律暖米，只有「先看結果」和案例用近黑反底 */
+.band{background:var(--bg)!important;color:var(--ink)!important;border-top:1px solid var(--line)}
+.band.top,.top{border-top:0}
+.wall{background:var(--deep)!important;color:var(--on1)!important;border-top:0}.wall h2{color:var(--on1)!important}.wall .sub{color:rgba(242,237,227,.7)!important}
+.ft2{background:var(--deep)!important;color:var(--on1)!important}.ft2 h2,.ft2 .sub,.ft2 *{color:var(--on1)!important}
+/* 標題：不用大色帶。一條短磚紅線＋襯線大標 */
+.hb{background:none!important;color:var(--ink)!important;margin:0 0 28px!important;padding:0!important}
+.hb::before{content:"";display:block;width:40px;height:3px;background:var(--acc);margin-bottom:20px}
+.hb h2,.band h2{color:var(--ink)!important;max-width:18em}
+.wall h2::before,.ovr h2::before,#qual h2::before,#chain h2::before{content:"";display:block;width:40px;height:3px;background:var(--acc);margin-bottom:20px}.ovr h2::before{margin-left:auto;margin-right:auto}
+.hb .flt,.flt{color:var(--mute)!important;opacity:1!important;font-weight:500!important;letter-spacing:.06em;margin:20px 0 -4px!important}
+/* 流程圖：線框、小圓角、最後一格近黑 */
+.fl{gap:8px!important}
+.fl li,.hb .fl li{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:var(--r-md)!important;color:var(--mute)!important;padding:14px 16px!important}
+.fl li b{color:var(--ink)!important;font-family:var(--sans)!important;font-weight:600!important}
+.fl li:not(:last-child)::after{display:none!important}
+.fl li i{background:none!important;color:var(--mute)!important;border:1px solid var(--line);width:24px!important;height:24px!important;font-size:12px!important}
+.fl li.end,.hb .fl li.end,.hb1 .fl li.end{background:var(--c1)!important;border-color:var(--c1)!important;color:rgba(242,237,227,.75)!important}.fl li.end b{color:var(--on1)!important}.fl li.end i{background:none!important;color:var(--on1)!important;border-color:rgba(242,237,227,.4)}
+.ln2 .tag{background:var(--c1)!important;color:var(--on1)!important;border-radius:var(--r-md)!important;font-family:var(--serif);font-weight:600}
+/* 卡片：米白表面、1px 細線、14 圓角、無陰影 */
+.metric,.wk,.lr,.box,.case,.tk,.kc,.mo,.vk>div,.of4 li,.odr li,.tg3,.vty li,.ccd,.shot,.kpi div,.facts div,.stats div{background:var(--surface)!important;border:1px solid var(--line)!important;border-radius:var(--r-lg)!important;box-shadow:none!important;color:var(--ink)}
+.kpi div,.odr li,.vty li,.tg3,.ccd,.of4 li{border-radius:var(--r-md)!important}
+.metric .no,.no{background:none!important;color:var(--ink)!important;border:1px solid var(--ink);font-family:var(--serif)!important;font-weight:600!important}
+img,.shot img,.lrg img,.vfr img,.crimg img,.gal img{border-radius:var(--r-md)!important}
+/* 看到／決定／結果 標籤：不用彩色，只用深淺 */
+.odr span.o,.odr span.d,.odr span.r{border-radius:4px!important;font-size:12px!important;font-weight:600!important;letter-spacing:.04em}
+.odr .o{background:var(--c2)!important;color:var(--mute)!important}.odr .d{background:none!important;color:var(--ink)!important;border:1px solid var(--ink)}.odr .r{background:var(--c1)!important;color:var(--on1)!important}
+/* 前後對比：暖灰 → 近黑，不用紅綠 */
+.bat{color:var(--mute)!important;font-weight:500!important;letter-spacing:.04em}
+.bar3>div{border-radius:var(--r-md)!important}.b0{background:var(--c2)!important}.b0 span,.b0 b{color:var(--ink)!important}.b1{background:var(--surface)!important;border:1px solid var(--line)}.b2{background:var(--c1)!important;color:var(--on1)!important}.b2 b,.b2 span{color:var(--on1)!important}
+.bar3 b{font-family:var(--serif)!important}
+.lrt{border-radius:4px!important;font-family:var(--sans)!important}.lrt.x{background:var(--c2)!important;color:var(--ink)!important}.lrt.o{background:var(--c1)!important;color:var(--on1)!important}
+.st{border-radius:4px!important;font-weight:600!important}.s0{background:none!important;color:var(--ink)!important;border:1px solid var(--ink)}.s1,.s2{background:var(--c2)!important;color:var(--ink)!important}
+.wt td.ok{color:var(--mute)!important;font-weight:500!important}
+.tk span,.kc span,.vk span,.of4 span,.crt,.ot i,.pl i,.tk3 span{color:var(--mute)!important;font-weight:500!important;letter-spacing:.06em}
+.tk em{color:var(--ink)!important;font-weight:400!important}
+.of4 p::before{color:var(--mute)!important;font-weight:500!important}
+.vh{border-left:0!important;padding-left:0!important;font-family:var(--serif)!important}
+.tk3 .a{background:var(--c2)!important}.tk3 .b{background:var(--surface)!important;border:1px solid var(--line)!important}.tk3 .c{background:var(--c1)!important;color:var(--on1)!important}.tk3 .c *{color:var(--on1)!important}.tk3>div{border-radius:var(--r-md)!important}
+.pathtag,.crt span{border-radius:4px!important;border-color:var(--line)!important;color:var(--mute)!important;font-weight:500!important}
+.pt{background:none!important;color:var(--mute)!important;border:1px solid var(--line);border-radius:4px!important;font-weight:500!important}
+/* 按鈕與展開：小圓角、細線、不跳 */
+.more summary,.cased summary{border:1px solid var(--ink)!important;border-radius:var(--r-sm)!important;color:var(--ink)!important;font-family:var(--sans)!important;font-weight:500!important;padding:8px 16px!important;transition:background var(--dur) var(--ease),color var(--dur) var(--ease)}
+.more summary:hover,.cased summary:hover{background:var(--c1);color:var(--on1)!important}
+.cased{background:none!important;border:0!important;border-radius:0!important;padding:16px 0 0!important}.cased summary{display:inline-block}
+.ccd summary{font-family:var(--sans)!important;font-weight:500!important}.ccd summary::after{color:var(--mute)!important}
+/* 總覽：標籤列 */
+.pl{background:none!important;border:1px solid var(--ink)!important;border-radius:99px!important;color:var(--ink)!important;font-family:var(--sans)!important;font-weight:500!important;padding:10px 20px!important;transition:background var(--dur) var(--ease),color var(--dur) var(--ease)!important}
+.pl:hover{background:var(--c1)!important;color:var(--on1)!important;transform:none!important}.pl:hover i{color:var(--on1)!important}
+/* 先看結果：一個主數字，其餘安靜排成一列 */
+.wg{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:0!important;margin-top:32px!important}
+.wg .nwb{background:none!important;color:var(--on1)!important;border-radius:0!important;padding:20px 20px 20px 0!important;min-height:0!important;border-top:1px solid rgba(242,237,227,.25);justify-content:flex-start!important}
+.wg .nwb+.nwb{padding-left:20px!important}
+.wg .nwb:first-child{grid-column:1/-1!important;border-top:0;padding:0 0 28px!important}
+body .wall .wg .nwb b{font-size:var(--t2)!important;color:var(--on1)!important}
+body .wall .wg .nwb:first-child b{font-size:clamp(56px,10vw,120px)!important;line-height:1!important;color:var(--on1)!important}
+.wg .nwb:first-child b::after{content:"";display:inline-block;width:.16em;height:.16em;border-radius:50%;background:var(--acc);margin-left:.08em}
+.wg .nwb p{color:rgba(242,237,227,.7)!important;opacity:1!important}
+.wco{margin-top:0!important;gap:0!important;border-top:1px solid rgba(242,237,227,.25)}.wco>div{border:0!important;border-radius:0!important;padding:20px 20px 0 0!important;color:rgba(242,237,227,.7)!important}.wco b{color:var(--on1)!important;font-family:var(--serif)!important}
+@media(max-width:800px){.wg{grid-template-columns:1fr 1fr!important}.wg .nwb+.nwb{padding-left:0!important}.wg .nwb:nth-child(odd):not(:first-child){padding-left:16px!important}}
+/* 案例：近黑反底、小圓角、數字用米色，磚紅只留一個圓點 */
+.crow{background:var(--c1)!important;border-radius:var(--r-lg)!important;color:var(--on1)!important}.crow h3{color:var(--on1)!important}
+.crbig b,.crbig em{color:var(--on1)!important}.crbig em::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-left:6px;vertical-align:baseline}
+.crst div{border-radius:var(--r-md)!important;border-color:rgba(242,237,227,.25)!important}.crst b{font-family:var(--serif)!important}
+.crba>div{background:rgba(242,237,227,.08)!important;border-radius:var(--r-md)!important}.crba .to{background:var(--on1)!important;color:var(--c1)!important}
+.cwrap .case{background:none!important;border:0!important}
+.br i{background:var(--line)!important;border-radius:2px!important}.br i.hi{background:var(--c1)!important}
+.aud th{background:var(--c1)!important;color:var(--on1)!important;font-weight:500!important}.aud .sum td{background:var(--c2)!important}
+/* 目錄與進度條 */
+.toc{background:rgba(248,244,236,.92)!important;border-color:var(--line)!important;border-radius:var(--r-lg)!important;box-shadow:none!important}.toc a.on{background:var(--c1)!important;color:var(--on1)!important}
+.tocb{background:var(--c1)!important;color:var(--on1)!important;border-radius:var(--r-sm)!important;box-shadow:none!important}
+.seg{background:rgba(242,237,227,.92)!important;border-color:var(--line)!important}.seg u{border-radius:0!important;height:2px!important;background:var(--line)!important}.seg u::after{background:var(--c1)!important}
+.band.wall h2,.band.ft2 h2,.wall .in>h2,.ft2 h2{color:var(--on1)!important}
+.top .stats div{background:none!important;border:0!important;border-top:1px solid rgba(242,237,227,.35)!important;border-radius:0!important;color:rgba(242,237,227,.8)!important;padding-left:0!important}.top .stats b{color:var(--on1)!important;font-family:var(--serif)!important}
+.top h1,.top .lede,.top p{color:var(--on1)}
+.okb,.ok,.metric .ok{border-color:var(--ink)!important}.okb b,.ok b{color:var(--ink)!important}
+.top::before{background:linear-gradient(180deg,rgba(20,17,13,.78),rgba(20,17,13,.4) 45%,rgba(20,17,13,.82))!important}.cr::before{background:var(--deep)!important}
+/* 動態：慢、不彈跳 */
+.js .rv,.js .nwb.rv{transform:translateY(12px)!important;transition:opacity 600ms var(--ease),transform 600ms var(--ease)!important}.js .rv.vis,.js .nwb.rv.vis{transform:none!important}
+a{color:inherit}
+</style>
+
 <style>
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
 .js .rv.vis{opacity:1;transform:none}
