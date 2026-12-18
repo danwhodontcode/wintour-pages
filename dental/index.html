@@ -467,10 +467,48 @@ a{color:inherit}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media print{.js .rv{opacity:1!important;transform:none!important}.pbar{display:none}}
 
-.top::before{content:none!important;display:none!important;background:none!important}</style></head><body>
+.top::before{content:none!important;display:none!important;background:none!important}
+:root{--bg:#FFFFFF!important;--surface:#FFFFFF!important;--c2:#EEF4FF!important;--ink:#1F2A37!important;--mute:#5B6673!important;--line:#E1E7EF!important;--c1:#0B5BD3!important;--on1:#FFFFFF!important;--acc:#F08A24!important;--deep:#EAF3FF!important;--rose:#F08A24!important;
+--serif:"Noto Sans TC","PingFang TC",system-ui,sans-serif!important;--sans:"Noto Sans TC","PingFang TC",system-ui,sans-serif!important;--r-sm:6px;--r-md:10px;--r-lg:12px}
+body h1,body h2,body .nwb b,body .crbig b,body .crba b{font-weight:700!important;letter-spacing:.02em!important}
+.band h2,h2{color:#0B5BD3!important}
+h2::before,.ovr h2::before,#qual h2::before,#chain h2::before{width:28px!important;height:4px!important;border-radius:2px;background:var(--acc)!important;margin-bottom:14px!important}
+.band.tn-sunk{--bg:#F4F6F9!important;--surface:#FFFFFF!important;--c2:#E6EEFB!important}
+.band.tn-ink{--bg:#EAF3FF!important;--ink:#1F2A37!important;--mute:#4F5D6E!important;--line:#C9DCF7!important;--surface:#FFFFFF!important;--c2:#D9E8FF!important;--c1:#0B5BD3!important;--on1:#FFFFFF!important}
+.band.tn-wine{--bg:#0B5BD3!important;--ink:#FFFFFF!important;--mute:rgba(255,255,255,.82)!important;--line:rgba(255,255,255,.3)!important;--acc:#FFD66B!important;--c1:#FFFFFF!important;--on1:#0B5BD3!important}
+.band.tn-wine h2,.band.tn-wine .ptq{color:#FFFFFF!important}.band.tn-wine .ptq{color:#FFD66B!important}
+.tn-ink img{box-shadow:0 0 0 1px #C9DCF7!important}
+.tn-ink .fl li.end,.tn-ink .fl li.end i{color:#fff!important;border-color:rgba(255,255,255,.5)!important}
+/* 開頭：淺藍漸層＋波浪邊 */
+body .top{background:linear-gradient(180deg,#FFFFFF 0%,#EAF4FF 45%,#CFE6FB 100%)!important;color:var(--ink)!important;padding-bottom:64px!important}
+body .top::after{content:""!important;display:block!important;position:absolute;left:0;right:0;bottom:-1px;height:34px;background:radial-gradient(circle at 50% 100%,#FFFFFF 69%,transparent 70%) repeat-x bottom/68px 34px;z-index:1;pointer-events:none}
+body .top h1{color:#0B5BD3!important}
+body .top .lede,body .top p{color:var(--ink)!important}
+body .top .stats div{border-top:1px solid #B9D3F3!important;color:var(--mute)!important}
+body .top .stats b{color:#0B5BD3!important}
+.dcrumb{display:inline-block;background:#0B5BD3;color:#fff;border-radius:99px;padding:3px 16px;letter-spacing:.08em;font-weight:700;margin:0 0 14px}
+.dtags{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 0;color:var(--mute)}
+/* 螢光筆重點、提示框 */
+.sth .stq{border-left:0!important;padding-left:0!important}
+.sth .stq b{background:linear-gradient(transparent 58%,#FFE27A 58%);padding:0 2px}
+.stk{background:#FFFFFF!important;border:0!important;border-left:4px solid #1BB36B!important;border-radius:8px!important;box-shadow:0 1px 0 #C9DCF7}
+.stk span::before{content:"✓";display:inline-grid;place-items:center;width:1.4em;height:1.4em;border-radius:50%;background:#1BB36B;color:#fff;margin-right:8px;font-weight:700}
+.vs .o{background:#0B5BD3!important;color:#fff!important}
+.opt{background:#fff}
+.jm a>i,.sth .stn b{color:#0B5BD3!important}
+.odr .r{background:#0B5BD3!important;color:#fff!important}
+.sth .stq b{display:inline!important}
+.sth .stn b,.jm a>i,.vs>i,.gdl i{font-family:var(--sans)!important;font-weight:800!important}
+.band.wall{--bg:#0A2A5E!important;background:#0A2A5E!important;--line:rgba(255,255,255,.25)!important;--mute:rgba(255,255,255,.8)!important;--ink:#fff!important}
+.band.wall h2,.wall .in>h2{color:#fff!important}
+.seg{background:#FFFFFF!important;border-top:1px solid var(--line)!important}
+.toc{background:#FFFFFF!important}
+.tocb{background:#0B5BD3!important;color:#fff!important}
+.crow>div:first-child p,.crow>div:first-child span,.crow>div:first-child small,.crow>div:first-child h3{color:rgba(255,255,255,.92)!important}
+</style></head><body>
 
 <header class="band top"><div class="in">
-<div><h1>從陌生人到走進診所，每一關我們都管數字</h1><p class="lede">贏拓幫診所做的事很單純：找到有需要的人、讓他留下聯絡方式、約他來諮詢。每一關有數字、有做法、有真實案例和素材。</p>
+<div><p class="dcrumb">服務流程／牙醫診所</p><h1>從陌生人到走進診所，每一關我們都管數字</h1><p class="lede">贏拓幫診所做的事很單純：找到有需要的人、讓他留下聯絡方式、約他來諮詢。每一關有數字、有做法、有真實案例和素材。</p><p class="dtags"><span>#植牙診所</span><span>#陶瓷貼片診所</span><span>#問卷名單</span><span>#電話培訓</span><span>#短影音</span></p>
 <div class="stats"><div><b>93 家</b>合作過的場館</div><div><b>31,075 筆</b>累計名單</div><div><b>2,126 位</b>累計成交客人</div></div></div>
 <div class="fun"><div class="fh"><span>案例 A・植牙・全口重建診所・新北・8月的真實數字</span>
 <strong>成交金額 $2,392,000<small>＝廣告費的 50.8 倍</small></strong></div><div class="fr"><div class="fl"><b>諮詢名單</b><span>廣告帶進來</span></div><div class="ft"><i style="width:100.0%"></i><em>42</em></div></div><div class="fr"><div class="fl"><b>預約諮詢</b><span>邀約率 33%</span></div><div class="ft"><i style="width:33.3%"></i><em>14</em></div></div><div class="fr"><div class="fl"><b>到診</b><span>到診率 79%</span></div><div class="ft"><i style="width:26.2%"></i><em>11</em></div></div><div class="fr"><div class="fl"><b>成交</b><span>成交率 73%</span></div><div class="ft"><i style="width:19.0%"></i><em>8</em></div></div>
@@ -486,7 +524,7 @@ a{color:inherit}
 <p class="stn"><b>01</b></p>
 <h2>鎖定對象的廣告</h2>
 <p class="sub">先讓對的人看到廣告、願意留資料。這一步全部是贏拓行銷團隊在做。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「名單會不會又少又貴？」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「名單會不會又少又貴？」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>做幾支素材放著跑，月底才看報表。</div><i>VS</i><div class="o rv"><span>我們的做法</span>多支素材同時測。每週在群組回報每一支的數字，名單成本太高的那支，當週就換掉。</div></div>
 <div class="stk rv"><span>案例數字</span><b>$935 → $785</b><p>一家植牙診所，每筆名單成本三週的變化</p></div>
 </div></section><section class="band tn-sunk" id="qty"><div class="in">
@@ -545,7 +583,7 @@ a{color:inherit}
 <p class="stn"><b>02</b></p>
 <h2>講清楚這家診所差在哪</h2>
 <p class="sub">植牙、貼片每一家都在做。廣告要讓患者知道這一家不一樣在哪，他才有理由留資料。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「每一家都在做植牙，患者為什麼要選我？」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「每一家都在做植牙，患者為什麼要選我？」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>廣告只寫療程名稱和優惠價，每一家看起來都一樣。</div><i>VS</i><div class="o rv"><span>我們的做法</span>先找出這家診所才有的東西，廣告就主打那一點。價格留到現場，由醫師評估後再談。</div></div>
 
 </div></section>
@@ -565,7 +603,7 @@ a{color:inherit}
 <p class="stn"><b>03</b></p>
 <h2>把名單變成到診</h2>
 <p class="sub">留了資料不等於會來。這一步要顧三件事：聯絡得上、約得到、人真的來。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「留了資料，電話卻都不接怎麼辦？」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「留了資料，電話卻都不接怎麼辦？」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>名單交給診所，後面就不管了。</div><i>VS</i><div class="o rv"><span>我們的做法</span>每一關都有數字：接通率、邀約率、到診率。哪一關掉了，就改那一關的做法。</div></div>
 <div class="stk rv"><span>案例數字</span><b>5.7–10.9% → 33%</b><p>同一家診所的邀約率，換問卷、重寫電話開場之後</p></div>
 </div></section><section class="band tn-sunk" id="paths"><div class="in"><div class="ph" id="path-phone"><h2>問卷名單：患者填問卷留電話，診所打電話約診</h2><ol class="fl"><li class=""><i>1</i><b>填問卷</b>留電話和困擾</li><li class=""><i>2</i><b>診所收到通知</b>馬上知道有人填</li><li class=""><i>3</i><b>打電話</b>先講他填的內容</li><li class=""><i>4</i><b>約診和提醒</b>到診前再確認</li><li class="end"><i>5</i><b>到診</b>醫師評估</li></ol>
@@ -608,7 +646,7 @@ a{color:inherit}
 <p class="stn"><b>04</b></p>
 <h2>有人打電話、有人跟進<span class="opt">加選</span></h2>
 <p class="sub">診所沒有人手即時打電話時，可以加選 Call Center。這是另外加選的服務，不在基本服務裡。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「名單進來了，但我們沒人可以馬上打電話。」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「名單進來了，但我們沒人可以馬上打電話。」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>櫃檯有空才回電，沒接就算了。</div><i>VS</i><div class="o rv"><span>我們的做法</span>名單一進來馬上通知。照話稿打，沒接的用簡訊再追，錄音回頭聽、回頭改。</div></div>
 
 </div></section>
@@ -628,7 +666,7 @@ a{color:inherit}
 <p class="stn"><b>05</b></p>
 <h2>開案與每月會議</h2>
 <p class="sub">廣告上線前，先把誰做什麼講清楚。之後每個月一起看數字。每個案子都有專案經理帶。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「合作起來會不會各做各的，出事才互相找人？」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「合作起來會不會各做各的，出事才互相找人？」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>簽約後直接開跑，出問題才開會。</div><i>VS</i><div class="o rv"><span>我們的做法</span>上線前兩場會：講好分工和 90 天怎麼走。上線後每月一場：一起看問題在廣告端，還是在診所這邊。</div></div>
 
 </div></section>
@@ -640,7 +678,7 @@ a{color:inherit}
 <p class="stn"><b>06</b></p>
 <h2>用數字判斷下一步</h2>
 <p class="sub">從廣告費一路追到成交金額。哪一關掉最多，就先修那一關。</p>
-<div class="stq rv"><span>老闆最常擔心</span><b>「我怎麼知道這筆錢花得值不值得？」</b></div>
+<div class="stq rv"><span>院長最常擔心</span><b>「我怎麼知道這筆錢花得值不值得？」</b></div>
 <div class="vs"><div class="u rv"><span>一般做法</span>只回報曝光和點擊，成交多少不清楚。</div><i>VS</i><div class="o rv"><span>我們的做法</span>廣告費、名單、預約、到診、成交、成交金額，放在同一條線上看。最後算出花 1 元回來幾元。</div></div>
 <div class="stk rv"><span>案例數字</span><b>0 → 8 位</b><p>6 月一個成交都沒有，8 月成交 8 位、$2,392,000</p></div>
 </div></section>
