@@ -497,6 +497,15 @@ body .top .stats b{color:#D2B85A!important}
 .toc{background:#191A1D!important;border-color:#2E2F31!important}
 .tocb{background:#B8A148!important;color:#fff!important}
 .crow>div:first-child p,.crow>div:first-child span,.crow>div:first-child small,.crow>div:first-child h3{color:rgba(255,255,255,.92)!important}
+
+/* 區塊之間：斜切、警示斜紋、金色斜線 */
+.band{position:relative}
+.band.sth{clip-path:polygon(0 0,100% 3.4vw,100% 100%,0 calc(100% - 3.4vw));padding-top:calc(var(--gap) + 3.4vw)!important;padding-bottom:calc(var(--gap) + 3.4vw)!important;margin:-1px 0}
+.band.sth:nth-of-type(odd){clip-path:polygon(0 3.4vw,100% 0,100% calc(100% - 3.4vw),0 100%)}
+.band.pt2::before,.band.pt2::after{content:"";position:absolute;left:0;right:0;height:12px;background:repeating-linear-gradient(-45deg,#B8A148 0 14px,#000 14px 28px)}
+.band.pt2::before{top:0}.band.pt2::after{bottom:0}
+.band.wall{clip-path:polygon(0 0,100% 3.4vw,100% 100%,0 100%);padding-top:calc(var(--gap) + 3.4vw)!important}
+.band:not(.sth):not(.pt2):not(.wall) + .band:not(.sth):not(.pt2):not(.wall)::before{content:"";position:absolute;top:-8px;left:50%;width:92px;height:16px;transform:translateX(-50%) skewX(-24deg);background:repeating-linear-gradient(90deg,#B8A148 0 10px,transparent 10px 20px);z-index:2}
 </style></head><body>
 
 <header class="band top"><div class="in">
